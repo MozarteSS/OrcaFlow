@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# ORCA files
+*.tmp
+*.int.tmp
+*.densities
+*.gbw
+*.opt
+*.xyz_all
+*.engrad
+*.pcgrad
+
+# Results
+results/*.out
+results/*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Arquivos de resultados ORCA
+results/
+results/*
+*.out
+*.inp
+*.gbw
+*.opt
+*.xyz
+*.tmp
+*.densities
+*.engrad
+*.pcgrad
